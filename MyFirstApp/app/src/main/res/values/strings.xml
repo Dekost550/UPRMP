@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">MyFirstApp</string>
+    ```xml
+    <string name="main_text">Мое первое приложение</string>
+    ```
+    ```xml
+    <string name="student_info">Студент: Маликов\nГруппа: 3.2ИСиП-1</string>
+    ```
+</resources>
